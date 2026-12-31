@@ -3,156 +3,258 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>سياسة الخصوصية — المعين AL-MUAEN</title>
-<meta name="description" content="سياسة الخصوصية لتطبيق المعين AL-MUAEN — بيانات محلية بالكامل، بلا تتبّع ولا إعلانات ولا خوادم.">
+<title>سياسة الخصوصية — المعين AL-MUAEN | NEXORA</title>
+<meta name="description" content="سياسة الخصوصية الرسمية لتطبيق المعين AL-MUAEN — بيانات محلية بالكامل، بلا تتبّع ولا إعلانات ولا خوادم.">
 <style>
   :root{
-    --emerald-deep:#062d22; --emerald:#0b4a37; --emerald-card:#0f5c45;
-    --gold:#d4af37; --gold-light:#e8c96a; --ivory:#f7f4ec; --muted:#b8c7c0;
+    --bg:#000000; --bg-soft:#0a0a0a; --card:#0e0e0e; --line:#242424;
+    --white:#ffffff; --grey:#b3b3b3; --grey-dim:#8a8a8a;
+    --gold:#c9a227; --gold-soft:#e2c76b;
   }
   *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
   body{
+    background:var(--bg); color:var(--white);
     font-family:"Segoe UI", Tahoma, "Noto Sans Arabic", "DejaVu Sans", sans-serif;
-    background:linear-gradient(180deg,var(--emerald-deep),var(--emerald) 40%,#083b2d);
-    color:var(--ivory); line-height:1.9; padding:32px 16px;
+    line-height:1.9; font-size:16px; -webkit-font-smoothing:antialiased;
   }
-  .card{
-    max-width:860px; margin:0 auto; background:rgba(255,255,255,0.05);
-    border:1px solid rgba(212,175,55,0.35); border-radius:16px; padding:36px 30px;
+  .wrap{max-width:920px; margin:0 auto; padding:0 24px;}
+
+  /* ── الترويسة ── */
+  header{border-bottom:1px solid var(--line); background:var(--bg); position:sticky; top:0; z-index:10;}
+  .head-in{display:flex; align-items:center; justify-content:space-between; padding:18px 24px; max-width:920px; margin:0 auto;}
+  .brand{display:flex; align-items:center; gap:12px;}
+  .brand-mark{
+    width:38px; height:38px; border:1.5px solid var(--gold); border-radius:9px;
+    display:flex; align-items:center; justify-content:center;
+    color:var(--gold-soft); font-weight:700; font-size:17px; letter-spacing:.5px;
   }
-  header{text-align:center; border-bottom:1px solid rgba(212,175,55,0.35); padding-bottom:22px; margin-bottom:26px;}
-  .logo{
-    display:inline-block; font-size:20px; letter-spacing:1px; color:var(--gold);
-    border:1px solid var(--gold); border-radius:999px; padding:4px 18px; margin-bottom:14px;
+  .brand-name{font-size:16px; font-weight:700; letter-spacing:2px; color:var(--white);}
+  .brand-sub{font-size:12px; color:var(--grey-dim); letter-spacing:1px;}
+  .head-tag{font-size:12.5px; color:var(--grey-dim); letter-spacing:.5px;}
+
+  /* ── العنوان الرئيسي ── */
+  .hero{padding:64px 0 44px; border-bottom:1px solid var(--line);}
+  .kicker{font-size:13px; letter-spacing:3px; color:var(--gold); font-weight:600; margin-bottom:14px;}
+  h1{font-size:40px; font-weight:800; line-height:1.3; letter-spacing:-.5px;}
+  .sub{margin-top:12px; color:var(--grey); font-size:16.5px;}
+  .meta{margin-top:20px; display:flex; flex-wrap:wrap; gap:10px 26px; font-size:13.5px; color:var(--grey-dim);}
+  .meta b{color:var(--grey); font-weight:600;}
+  .chips{margin-top:24px; display:flex; flex-wrap:wrap; gap:10px;}
+  .chip{
+    border:1px solid var(--line); background:var(--bg-soft); color:var(--white);
+    font-size:13px; padding:7px 16px; border-radius:100px;
   }
-  h1{font-size:26px; color:var(--gold-light); margin-bottom:6px;}
-  h2{font-size:19px; color:var(--gold-light); margin:26px 0 8px;}
-  h3{font-size:16px; color:var(--ivory); margin:14px 0 4px;}
-  p, li{font-size:15.5px; color:var(--ivory);}
-  ul{padding-right:22px; margin:6px 0;}
-  li{margin:4px 0;}
-  .meta{color:var(--muted); font-size:13.5px;}
-  .pill{
-    display:inline-block; background:rgba(212,175,55,0.15); border:1px solid rgba(212,175,55,0.5);
-    color:var(--gold-light); border-radius:999px; padding:2px 14px; font-size:13px; margin:3px 2px;
+  .chip::before{content:"●"; color:var(--gold); font-size:9px; margin-left:8px; vertical-align:2px;}
+
+  /* ── صندوق الملخص ── */
+  .summary{
+    margin:44px 0; padding:28px 30px; background:var(--bg-soft);
+    border:1px solid var(--line); border-right:3px solid var(--gold); border-radius:10px;
   }
-  .notice{
-    background:rgba(212,175,55,0.1); border-right:4px solid var(--gold);
-    padding:12px 16px; border-radius:8px; margin:14px 0; font-size:15px;
-  }
-  .lang{margin-top:38px; border-top:2px dashed rgba(212,175,55,0.35); padding-top:26px;}
-  .lang h2:first-child{margin-top:0;}
-  footer{text-align:center; color:var(--muted); font-size:13px; margin-top:30px;}
-  a{color:var(--gold-light);}
+  .summary p{font-size:17px; color:var(--white);}
+  .summary strong{color:var(--gold-soft); font-weight:700;}
+
+  /* ── الأقسام ── */
+  section{padding:38px 0; border-bottom:1px solid var(--line);}
+  .sec-head{display:flex; align-items:baseline; gap:16px; margin-bottom:18px;}
+  .sec-num{font-size:13px; font-weight:700; color:var(--gold); letter-spacing:2px; font-family:Consolas,monospace;}
+  h2{font-size:23px; font-weight:700; letter-spacing:-.2px;}
+  p{color:#d9d9d9; margin:8px 0;}
+  ul{list-style:none; margin:12px 0;}
+  ul li{position:relative; padding-right:22px; margin:9px 0; color:#d9d9d9; font-size:15.5px;}
+  ul li::before{content:""; position:absolute; right:0; top:13px; width:7px; height:7px; background:var(--gold); border-radius:2px;}
+  ul li b, p b{color:var(--white); font-weight:700;}
+  .dim{color:var(--grey-dim); font-size:13.5px;}
   code{
-    background:rgba(0,0,0,0.3); border:1px solid rgba(212,175,55,0.3);
-    border-radius:6px; padding:1px 7px; font-size:13.5px; direction:ltr; display:inline-block;
+    background:#161616; border:1px solid var(--line); color:var(--gold-soft);
+    padding:2px 9px; border-radius:6px; font-size:13.5px; direction:ltr; display:inline-block;
+    font-family:Consolas, "Courier New", monospace;
   }
-  table{width:100%; border-collapse:collapse; margin:10px 0; font-size:14.5px;}
-  th,td{border:1px solid rgba(212,175,55,0.3); padding:8px 10px; text-align:right; vertical-align:top;}
-  th{background:rgba(212,175,55,0.15); color:var(--gold-light);}
+
+  /* ── الجدول ── */
+  .table-box{overflow-x:auto; margin:18px 0 8px; border:1px solid var(--line); border-radius:10px;}
+  table{width:100%; border-collapse:collapse; font-size:14.5px; min-width:640px;}
+  th{
+    background:#141414; color:var(--gold-soft); font-weight:700; font-size:13.5px;
+    letter-spacing:.5px; text-align:right; padding:14px 16px; border-bottom:1px solid var(--line);
+  }
+  td{padding:13px 16px; border-bottom:1px solid #1a1a1a; color:#d9d9d9; vertical-align:top;}
+  tr:last-child td{border-bottom:none;}
+  td:first-child{color:var(--white); white-space:nowrap;}
+
+  /* ── التنبيه ── */
+  .note{
+    background:var(--bg-soft); border:1px solid var(--line); border-radius:10px;
+    padding:16px 20px; margin:16px 0; color:var(--grey); font-size:14.5px;
+  }
+
+  /* ── القسم الإنجليزي ── */
+  .en{margin-top:46px; padding-top:40px; border-top:2px solid var(--line);}
+  .en .kicker{color:var(--grey-dim);}
+  .en h2{color:var(--white);}
+  .en ul li::before{background:#555;}
+
+  /* ── التواصل ── */
+  .contact{
+    display:flex; flex-wrap:wrap; gap:14px; align-items:center; justify-content:space-between;
+    background:var(--bg-soft); border:1px solid var(--line); border-radius:10px;
+    padding:22px 26px; margin-top:16px;
+  }
+  .contact a{
+    color:var(--bg); background:var(--white); text-decoration:none; font-weight:700;
+    padding:11px 26px; border-radius:8px; font-size:15px; direction:ltr; display:inline-block;
+    transition:.15s;
+  }
+  .contact a:hover{background:var(--gold-soft);}
+
+  /* ── التذييل ── */
+  footer{padding:36px 0 48px; text-align:center; color:var(--grey-dim); font-size:13.5px;}
+  footer .brand-line{color:var(--white); font-weight:600; letter-spacing:1px; margin-bottom:6px;}
+
+  @media (max-width:640px){
+    h1{font-size:30px;}
+    .head-tag{display:none;}
+    .contact{flex-direction:column; align-items:flex-start;}
+  }
 </style>
 </head>
 <body>
-<div class="card">
-  <header>
-    <div class="logo">NEXORA™</div>
-    <h1>سياسة الخصوصية</h1>
-    <p>تطبيق <strong>المعين — AL-MUAEN</strong></p>
-    <p class="meta">الحزمة: <code>com.almuain.app</code> • المطوّر: CYBER-HACKER-Studio / NEXORA Studio</p>
-    <p class="meta">آخر تحديث: 31 ديسمبر 2026</p>
-    <div>
-      <span class="pill">بلا حسابات</span>
-      <span class="pill">بلا إعلانات</span>
-      <span class="pill">بلا تتبّع</span>
-      <span class="pill">بلا خوادم</span>
-    </div>
-  </header>
 
-  <div class="notice">
-    باختصار: <strong>تطبيق المعين لا يجمع بياناتك الشخصية ولا يرسلها إلى أي خادم.</strong>
-    كل ما تكتبه أو تختاره يبقى على جهازك وحده، والاتصال بالإنترنت يُستخدم فقط لتشغيل
-    التلاوات الصوتية عند طلبك.
+<header>
+  <div class="head-in">
+    <div class="brand">
+      <div class="brand-mark">N</div>
+      <div>
+        <div class="brand-name">NEXORA</div>
+        <div class="brand-sub">CYBER-HACKER-Studio</div>
+      </div>
+    </div>
+    <div class="head-tag">سياسة الخصوصية الرسمية</div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="hero">
+    <div class="kicker">PRIVACY POLICY</div>
+    <h1>سياسة الخصوصية</h1>
+    <p class="sub">تطبيق <strong>المعين — AL-MUAEN</strong></p>
+    <div class="meta">
+      <span><b>الحزمة:</b> <code>com.almuain.app</code></span>
+      <span><b>الإصدار من:</b> NEXORA Studio</span>
+      <span><b>آخر تحديث:</b> 31 ديسمبر 2026</span>
+    </div>
+    <div class="chips">
+      <span class="chip">بلا حسابات</span>
+      <span class="chip">بلا إعلانات</span>
+      <span class="chip">بلا تتبّع</span>
+      <span class="chip">بلا خوادم</span>
+    </div>
   </div>
 
-  <h2>1) البيانات التي تُخزَّن على جهازك</h2>
-  <p>لا يُنشئ التطبيق حسابًا ولا يطلب تسجيلًا، ويُخزّن محليًا داخل قاعدة بيانات على جهازك فقط:</p>
-  <ul>
-    <li>ملاحظات التدبر (الخواطر الشخصية المرتبطة بالسورة والآية) والعناوين والوسوم.</li>
-    <li>خطط الحفظ والمراجعة وآياتها وحالتها اليومية.</li>
-    <li>نتائج الاختبارات القرآنية، بما في ذلك «نقاط الضعف» (مفتاح الآية ونتيجة الإجابة فقط).</li>
-    <li>سجل جلسات القراءة والإحصاءات والإنجازات وسجل النشاط.</li>
-    <li>عدادات المسبحة وتقدم الختمة والمفضلات والمرجعيات وإعداداتك (المدينة، التذكيرات، المظهر…).</li>
-  </ul>
+  <div class="summary">
+    <p><strong>الخلاصة:</strong> تطبيق المعين لا يجمع بياناتك الشخصية ولا يرسلها إلى أي خادم.
+    كل ما تكتبه أو تختاره يبقى على جهازك وحده، ويُستخدم الاتصال بالإنترنت فقط لتشغيل
+    التلاوات الصوتية عند طلبك.</p>
+  </div>
 
-  <h2>2) التشفير والحماية</h2>
-  <ul>
-    <li>حقول «رحلتي مع القرآن» النصية تُشفَّر على الجهاز بمعيار <strong>AES-256-GCM</strong> عبر مفتاح
-      داخل <strong>Android Keystore</strong> غير قابل للتصدير.</li>
-    <li>يمكنك تصدير نسخة احتياطية <strong>مشفّرة بكلمة مرور</strong> تحددها أنت
-      (PBKDF2-HMAC-SHA256 + AES-256-GCM)، أو نسخة عادية — والملف يبقى عندك.</li>
-    <li>يتم منع لقطات الشاشة أثناء عرض بيانات «رحلتي مع القرآن»، ويتحقق التطبيق من
-      سلامة توقيعه ويرفض النسخ المعدّلة.</li>
-  </ul>
-
-  <h2>3) الأذونات وسبب كل إذن</h2>
-  <table>
-    <tr><th>الأذونات</th><th>الاستخدام</th><th>هل تُرسل بيانات لخارج الجهاز؟</th></tr>
-    <tr><td><code>INTERNET</code></td><td>تشغيل التلاوات الصوتية والتواشيح عند طلبك فقط</td><td>لا تُرسل أي بيانات شخصية</td></tr>
-    <tr><td><code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code> (اختياري)</td><td>حساب مواقيت الصلاة للموقع الحالي — الحساب يتم على الجهاز</td><td>لا</td></tr>
-    <tr><td><code>POST_NOTIFICATIONS</code></td><td>الأذان والتذكيرات الاختيارية</td><td>لا</td></tr>
-    <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>إعادة جدولة التذكيرات بعد إعادة تشغيل الجهاز</td><td>لا</td></tr>
-    <tr><td><code>SCHEDULE_EXACT_ALARM</code> / <code>USE_EXACT_ALARM</code></td><td>دقة توقيت الأذان والتنبيهات</td><td>لا</td></tr>
-    <tr><td><code>WAKE_LOCK</code> / <code>VIBRATE</code></td><td>تشغيل الصوت في الخلفية واهتزاز المسبحة</td><td>لا</td></tr>
-    <tr><td><code>FOREGROUND_SERVICE</code> (+ MEDIA_PLAYBACK)</td><td>تشغيل التلاوات والأذان في الخلفية</td><td>لا</td></tr>
-  </table>
-  <p class="meta">لا يجمع التطبيق أي إذن دون استخدام فعلي مذكور أعلاه.</p>
-
-  <h2>4) مشاركة البيانات والطرف الثالث</h2>
-  <ul>
-    <li><strong>لا بيع ولا مشاركة ولا تحليلات:</strong> لا يشارك التطبيق أي بيانات مع أي طرف ثالث.</li>
-    <li>لا توجد مكتبات إعلانات أو تتبّع أو تحليلات داخل التطبيق.</li>
-    <li>لا توجد حسابات ولا تسجيل دخول ولا خدمات سحابية تابعة للمطوّر.</li>
-  </ul>
-
-  <h2>5) حذف بياناتك</h2>
-  <ul>
-    <li>يمكنك حذف أي ملاحظة أو خطة أو سجل من داخل التطبيق مباشرة.</li>
-    <li>لمسح كل شيء: إعدادات النظام ← التطبيقات ← المعين ← التخزين ← «مسح البيانات».</li>
-    <li>عند حذف التطبيق يُزال كل ما سبق أيضًا (ما لم يكن لديك نسخة احتياطية مُصدَّرة).</li>
-  </ul>
-
-  <h2>6) ملاحظات مهمة</h2>
-  <ul>
-    <li>النسخ الاحتياطي السحابي للنظام (إن كان مفعّلًا في جهازك): إن استُعيدت قاعدة البيانات
-      على جهاز جديد دون مفتاح الجهاز القديم فلن يمكن فك الحقول المشفّرة — ولنقل بياناتك
-      استخدم تصدير/الاستيراد من داخل التطبيق.</li>
-    <li>ملاحظات التدبر خواطر شخصية وليست تفسيرًا معتمدًا ولا فتوى.</li>
-    <li>التواريخ الهجرية محسوبة بتقويم أم القرى وقد تختلف عن الرؤية الرسمية المحلية.</li>
-    <li>التطبيق موجّه للاستخدام العام والعمر 3+، ولا يحتوي محتوى للبالغين.</li>
-  </ul>
-
-  <h2>7) التواصل</h2>
-  <p>لأي استفسار حول الخصوصية: <a href="mailto:cyber.hacker6u@gmail.com">cyber.hacker6u@gmail.com</a></p>
-
-  <div class="lang" dir="ltr">
-    <h2>Privacy Policy (English summary)</h2>
-    <p><strong>AL-MUAEN</strong> (<code>com.almuain.app</code>) by CYBER-HACKER-Studio / NEXORA Studio — last updated: December 31, 2026.</p>
+  <section>
+    <div class="sec-head"><span class="sec-num">01</span><h2>البيانات التي تُخزَّن على جهازك</h2></div>
+    <p>لا يُنشئ التطبيق حسابًا ولا يطلب تسجيلًا، ويُخزَّن محليًا داخل قاعدة بيانات على جهازك فقط:</p>
     <ul>
-      <li><strong>No account, no ads, no trackers, no analytics, no servers.</strong> The app does not send your personal data anywhere.</li>
-      <li>All content you create (tadabbur notes, memorization plans, quiz results including weak-point data, reading history, counters, favorites and settings) is stored <strong>locally on your device</strong> only.</li>
-      <li>Journey free-text fields are encrypted at rest with <strong>AES-256-GCM</strong> using a non-exportable Android Keystore key. Backups can optionally be encrypted with your own password (PBKDF2-HMAC-SHA256 + AES-256-GCM).</li>
-      <li><strong>Internet</strong> is used only to stream audio recitations you request. <strong>Location</strong> (optional) is used solely to calculate prayer times on-device. Other permissions (notifications, exact alarms, boot rescheduling, vibration, foreground playback) serve the features described in the Arabic section above and send no data.</li>
-      <li><strong>No data is shared with third parties</strong> and nothing is sold.</li>
-      <li><strong>Deletion:</strong> delete items in-app, or clear the app's data from Android settings, or uninstall the app.</li>
-      <li>Contact: <a href="mailto:cyber.hacker6u@gmail.com">cyber.hacker6u@gmail.com</a></li>
+      <li>ملاحظات التدبر (الخواطر الشخصية المرتبطة بالسورة والآية) والعناوين والوسوم.</li>
+      <li>خطط الحفظ والمراجعة وآياتها وحالتها اليومية.</li>
+      <li>نتائج الاختبارات القرآنية، بما في ذلك «نقاط الضعف» (مفتاح الآية ونتيجة الإجابة فقط).</li>
+      <li>سجل جلسات القراءة والإحصاءات والإنجازات وسجل النشاط.</li>
+      <li>عدادات المسبحة وتقدم الختمة والمفضلات والمرجعيات وإعداداتك (المدينة، التذكيرات، المظهر…).</li>
     </ul>
-    <p class="meta">This policy applies to the app as distributed on app stores. Changes will be reflected by updating the date above.</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="sec-num">02</span><h2>التشفير والحماية</h2></div>
+    <ul>
+      <li>حقول «رحلتي مع القرآن» النصية تُشفَّر على الجهاز بمعيار <b>AES-256-GCM</b> عبر مفتاح داخل <b>Android Keystore</b> غير قابل للتصدير.</li>
+      <li>يمكنك تصدير نسخة احتياطية <b>مشفّرة بكلمة مرور</b> تحددها أنت (PBKDF2-HMAC-SHA256 + AES-256-GCM)، أو نسخة عادية — والملف يبقى عندك.</li>
+      <li>يتم منع لقطات الشاشة أثناء عرض بيانات «رحلتي مع القرآن»، ويتحقق التطبيق من سلامة توقيعه ويرفض النسخ المعدّلة.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="sec-num">03</span><h2>الأذونات وسبب كل إذن</h2></div>
+    <div class="table-box">
+      <table>
+        <tr><th>الأذونات</th><th>الاستخدام</th><th>هل تُرسل بيانات لخارج الجهاز؟</th></tr>
+        <tr><td><code>INTERNET</code></td><td>تشغيل التلاوات الصوتية والتواشيح عند طلبك فقط</td><td>لا تُرسل أي بيانات شخصية</td></tr>
+        <tr><td><code>ACCESS_FINE_LOCATION</code><br><code>ACCESS_COARSE_LOCATION</code> <span class="dim">(اختياري)</span></td><td>حساب مواقيت الصلاة للموقع الحالي — الحساب يتم على الجهاز</td><td>لا</td></tr>
+        <tr><td><code>POST_NOTIFICATIONS</code></td><td>الأذان والتذكيرات الاختيارية</td><td>لا</td></tr>
+        <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>إعادة جدولة التذكيرات بعد إعادة تشغيل الجهاز</td><td>لا</td></tr>
+        <tr><td><code>SCHEDULE_EXACT_ALARM</code><br><code>USE_EXACT_ALARM</code></td><td>دقة توقيت الأذان والتنبيهات</td><td>لا</td></tr>
+        <tr><td><code>WAKE_LOCK</code> / <code>VIBRATE</code></td><td>تشغيل الصوت في الخلفية واهتزاز المسبحة</td><td>لا</td></tr>
+        <tr><td><code>FOREGROUND_SERVICE</code><br><span class="dim">+ MEDIA_PLAYBACK</span></td><td>تشغيل التلاوات والأذان في الخلفية</td><td>لا</td></tr>
+      </table>
+    </div>
+    <p class="dim">لا يجمع التطبيق أي إذن دون استخدام فعلي مذكور أعلاه.</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="sec-num">04</span><h2>مشاركة البيانات والطرف الثالث</h2></div>
+    <ul>
+      <li><b>لا بيع ولا مشاركة ولا تحليلات:</b> لا يشارك التطبيق أي بيانات مع أي طرف ثالث.</li>
+      <li>لا توجد مكتبات إعلانات أو تتبّع أو تحليلات داخل التطبيق.</li>
+      <li>لا توجد حسابات ولا تسجيل دخول ولا خدمات سحابية تابعة للمطوّر.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="sec-num">05</span><h2>حذف بياناتك</h2></div>
+    <ul>
+      <li>يمكنك حذف أي ملاحظة أو خطة أو سجل من داخل التطبيق مباشرة.</li>
+      <li>لمسح كل شيء: إعدادات النظام ← التطبيقات ← المعين ← التخزين ← «مسح البيانات».</li>
+      <li>عند حذف التطبيق يُزال كل ما سبق أيضًا (ما لم يكن لديك نسخة احتياطية مُصدَّرة).</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="sec-num">06</span><h2>ملاحظات مهمة</h2></div>
+    <ul>
+      <li><b>النسخ الاحتياطي السحابي للنظام</b> (إن كان مفعّلًا في جهازك): إن استُعيدت قاعدة البيانات على جهاز جديد دون مفتاح الجهاز القديم فلن يمكن فك الحقول المشفّرة — ولنقل بياناتك استخدم تصدير/الاستيراد من داخل التطبيق.</li>
+      <li>ملاحظات التدبر خواطر شخصية وليست تفسيرًا معتمدًا ولا فتوى.</li>
+      <li>التواريخ الهجرية محسوبة بتقويم أم القرى وقد تختلف عن الرؤية الرسمية المحلية.</li>
+      <li>التطبيق موجّه للاستخدام العام والعمر 3+، ولا يحتوي محتوى للبالغين.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="sec-num">07</span><h2>التواصل</h2></div>
+    <p>لأي استفسار حول الخصوصية أو بيانات التطبيق، تواصل معنا:</p>
+    <div class="contact">
+      <span style="color:var(--grey); font-size:14.5px;">فريق NEXORA — دعم المعين</span>
+      <a href="mailto:nexora.team77@gmail.com">nexora.team77@gmail.com</a>
+    </div>
+  </section>
+
+  <div class="en" dir="ltr">
+    <div class="kicker">ENGLISH SUMMARY</div>
+    <h2>Privacy Policy (English)</h2>
+    <p class="dim" style="margin-top:8px;">AL-MUAEN (<code>com.almuain.app</code>) by NEXORA Studio — last updated: December 31, 2026.</p>
+    <ul>
+      <li><b>No account, no ads, no trackers, no analytics, no servers.</b> The app does not send your personal data anywhere.</li>
+      <li>All content you create (tadabbur notes, memorization plans, quiz results including weak-point data, reading history, counters, favorites and settings) is stored <b>locally on your device</b> only.</li>
+      <li>Journey free-text fields are encrypted at rest with <b>AES-256-GCM</b> using a non-exportable Android Keystore key. Backups can optionally be encrypted with your own password (PBKDF2-HMAC-SHA256 + AES-256-GCM).</li>
+      <li><b>Internet</b> is used only to stream audio recitations you request. <b>Location</b> (optional) is used solely to calculate prayer times on-device. Other permissions (notifications, exact alarms, boot rescheduling, vibration, foreground playback) serve the features described above and send no data.</li>
+      <li><b>No data is shared with third parties</b> and nothing is sold.</li>
+      <li><b>Deletion:</b> delete items in-app, or clear the app's data from Android settings, or uninstall the app.</li>
+      <li>Contact: <a href="mailto:nexora.team77@gmail.com" style="color:var(--gold-soft);">nexora.team77@gmail.com</a></li>
+    </ul>
+    <p class="dim">This policy applies to the app as distributed on app stores. Changes will be reflected by updating the date above.</p>
   </div>
 
   <footer>
-    © 2026 CYBER-HACKER-Studio / NEXORA™ — جميع الحقوق محفوظة
+    <div class="brand-line">NEXORA™</div>
+    <div>© 2026 CYBER-HACKER-Studio — جميع الحقوق محفوظة</div>
   </footer>
+
 </div>
 </body>
 </html>
